@@ -89,7 +89,7 @@
       };
       path = {
         lower = "0.9.1";
-        upper = "0.10";
+        upper = "0.11";
       };
       path-io = {
         lower = "1.6.3";
@@ -181,7 +181,7 @@
       base = "4.21.0.0";
       hedgehog = "1.7";
       incipit-core = "0.7.0.2";
-      path = "0.9.6";
+      path = "0.10.0";
       path-io = "1.8.2";
       polysemy = "1.9.2.0";
       polysemy-conc = "0.15.0.0";
@@ -384,8 +384,8 @@
         repo = "hackage.haskell.org";
       };
       unordered-containers = {
-        version = "0.2.21";
-        hash = "0na84q5vxxww3pmz72ihpx4j7dhk71z28r55i7j0pq7mj27jasb0";
+        version = "0.2.21.1";
+        hash = "0778vm0632ddgi74096a4lcf5di0ra2wq2xafifrd9c2s07wgbj5";
         repo = "hackage.haskell.org";
       };
       witherable = {
@@ -436,8 +436,8 @@
         repo = "hackage.haskell.org";
       };
       path = {
-        version = "0.9.6";
-        hash = "16hgrkvd27c9vp5447d1dv3b3fi0fv0jfig10h2j37mzk4850wg8";
+        version = "0.10.0";
+        hash = "1iakgln6p66knzknhqh4jbv4jxx3p6y2kv1f2yddi39ssg5rybzs";
         repo = "hackage.haskell.org";
       };
       path-io = {
@@ -511,8 +511,8 @@
         repo = "hackage.haskell.org";
       };
       unordered-containers = {
-        version = "0.2.21";
-        hash = "0na84q5vxxww3pmz72ihpx4j7dhk71z28r55i7j0pq7mj27jasb0";
+        version = "0.2.21.1";
+        hash = "0778vm0632ddgi74096a4lcf5di0ra2wq2xafifrd9c2s07wgbj5";
         repo = "hackage.haskell.org";
       };
       witherable = {
