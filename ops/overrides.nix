@@ -546,9 +546,9 @@ mkDerivation {
 ;
     unordered-containers = {
   meta = {
-    sha256 = "0na84q5vxxww3pmz72ihpx4j7dhk71z28r55i7j0pq7mj27jasb0";
+    sha256 = "0778vm0632ddgi74096a4lcf5di0ra2wq2xafifrd9c2s07wgbj5";
     url = "https://hackage.haskell.org";
-    ver = "0.2.21";
+    ver = "0.2.21.1";
   };
   drv = { mkDerivation, base, bytestring, ChasingBottoms, containers
 , deepseq, hashable, hashmap, HUnit, lib, nothunks, QuickCheck
@@ -557,8 +557,8 @@ mkDerivation {
 }:
 mkDerivation {
   pname = "unordered-containers";
-  version = "0.2.21";
-  src = /nix/store/ld4hwdryaajryhzbsrflbpnqvd0pj634-source;
+  version = "0.2.21.1";
+  src = /nix/store/w181cg7f8i21gk8sa3kdy7vp2j587h4b-source;
   libraryHaskellDepends = [ base deepseq hashable template-haskell ];
   testHaskellDepends = [
     base ChasingBottoms containers hashable HUnit nothunks QuickCheck
@@ -834,26 +834,27 @@ mkDerivation {
 ;
     path = {
   meta = {
-    sha256 = "16hgrkvd27c9vp5447d1dv3b3fi0fv0jfig10h2j37mzk4850wg8";
+    sha256 = "1iakgln6p66knzknhqh4jbv4jxx3p6y2kv1f2yddi39ssg5rybzs";
     url = "https://hackage.haskell.org";
-    ver = "0.9.6";
+    ver = "0.10.0";
   };
   drv = { mkDerivation, aeson, base, bytestring, deepseq, exceptions
 , filepath, genvalidity, genvalidity-hspec, hashable, hspec, lib
-, QuickCheck, template-haskell, text, validity-bytestring
+, QuickCheck, should-not-typecheck, template-haskell, text
+, validity-bytestring
 }:
 mkDerivation {
   pname = "path";
-  version = "0.9.6";
-  src = /nix/store/17x0d7bdy3wg6nq9zw20ndi417gy13ck-source;
+  version = "0.10.0";
+  src = /nix/store/2qvy7jni1pylaacfx4yrxx1s3scxsp3s-source;
   libraryHaskellDepends = [
     aeson base deepseq exceptions filepath hashable template-haskell
     text
   ];
   testHaskellDepends = [
     aeson base bytestring exceptions filepath genvalidity
-    genvalidity-hspec hspec QuickCheck template-haskell
-    validity-bytestring
+    genvalidity-hspec hspec QuickCheck should-not-typecheck
+    template-haskell validity-bytestring
   ];
   doHaddock = false;
   description = "Support for well-typed paths";
@@ -1236,9 +1237,9 @@ mkDerivation {
 ;
     unordered-containers = {
   meta = {
-    sha256 = "0na84q5vxxww3pmz72ihpx4j7dhk71z28r55i7j0pq7mj27jasb0";
+    sha256 = "0778vm0632ddgi74096a4lcf5di0ra2wq2xafifrd9c2s07wgbj5";
     url = "https://hackage.haskell.org";
-    ver = "0.2.21";
+    ver = "0.2.21.1";
   };
   drv = { mkDerivation, base, bytestring, ChasingBottoms, containers
 , deepseq, hashable, hashmap, HUnit, lib, nothunks, QuickCheck
@@ -1247,8 +1248,8 @@ mkDerivation {
 }:
 mkDerivation {
   pname = "unordered-containers";
-  version = "0.2.21";
-  src = /nix/store/ld4hwdryaajryhzbsrflbpnqvd0pj634-source;
+  version = "0.2.21.1";
+  src = /nix/store/w181cg7f8i21gk8sa3kdy7vp2j587h4b-source;
   libraryHaskellDepends = [ base deepseq hashable template-haskell ];
   testHaskellDepends = [
     base ChasingBottoms containers hashable HUnit nothunks QuickCheck
