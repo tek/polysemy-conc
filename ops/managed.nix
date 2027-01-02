@@ -193,7 +193,7 @@
       process = "1.6.25.0";
       stm-chans = "3.0.0.11";
       tasty = "1.5.5";
-      tasty-expected-failure = "0.12.3";
+      tasty-expected-failure = "0.12.4";
       tasty-hedgehog = "1.4.0.2";
       typed-process = "0.2.13.0";
       unix = "2.8.6.0";
@@ -496,8 +496,8 @@
         repo = "hackage.haskell.org";
       };
       tasty-expected-failure = {
-        version = "0.12.3";
-        hash = "1dplg5n7rv8azy7xysl0z85inicvcxwprf5n9lh5k12lki5i1hdc";
+        version = "0.12.4";
+        hash = "102dq9spizkj9jyd8phzfwgkppmk8jp2zxw0930lq2x3pk6wzvrk";
         repo = "hackage.haskell.org";
       };
       tasty-hedgehog = {

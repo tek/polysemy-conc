@@ -1160,20 +1160,21 @@ mkDerivation {
 ;
     tasty-expected-failure = {
   meta = {
-    sha256 = "1dplg5n7rv8azy7xysl0z85inicvcxwprf5n9lh5k12lki5i1hdc";
+    sha256 = "102dq9spizkj9jyd8phzfwgkppmk8jp2zxw0930lq2x3pk6wzvrk";
     url = "https://hackage.haskell.org";
-    ver = "0.12.3";
+    ver = "0.12.4";
   };
-  drv = { mkDerivation, base, hedgehog, lib, tagged, tasty, tasty-golden
-, tasty-hedgehog, tasty-hunit, unbounded-delays
+  drv = { mkDerivation, base, hedgehog, lib, monad-control, tasty
+, tasty-golden, tasty-hedgehog, tasty-hunit
 }:
 mkDerivation {
   pname = "tasty-expected-failure";
-  version = "0.12.3";
-  src = /nix/store/qrh487167vrz6d983f0kxwkgicvf4nj9-source;
-  libraryHaskellDepends = [ base tagged tasty unbounded-delays ];
+  version = "0.12.4";
+  src = /nix/store/c2l66zfp8w32b3d1qkyp2br4sl97q9dy-source;
+  libraryHaskellDepends = [ base tasty ];
   testHaskellDepends = [
-    base hedgehog tasty tasty-golden tasty-hedgehog tasty-hunit
+    base hedgehog monad-control tasty tasty-golden tasty-hedgehog
+    tasty-hunit
   ];
   homepage = "http://github.com/nomeata/tasty-expected-failure";
   description = "Mark tasty tests as failure expected";
